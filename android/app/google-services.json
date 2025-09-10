@@ -1,0 +1,37 @@
+{
+  "project_info": {
+    "project_number": "839008900932",
+    "project_id": "doseup-11",
+    "storage_bucket": "doseup-11.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:839008900932:android:a64d1c4943e831f9586911",
+        "android_client_info": {
+          "package_name": "com.example.doseup"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOkUc2mURTCl7GlaSDeZoD2MexDp8LP4U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1",
+  "rules": {
+    "users": {
+      "$uid": {
+        ".read": "$uid === auth.uid",
+        ".write": "$uid === auth.uid"
+      }
+    }
+  }
+}
